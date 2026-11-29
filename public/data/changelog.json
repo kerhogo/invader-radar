@@ -1,5 +1,8 @@
 {
 "entries":[
+{"date":"2026-11-29","type":"status_change","id":"CAPF_01","city":"CAPF","from":"ok","to":"damaged"},
+{"date":"2026-11-29","type":"status_change","id":"CAPF_07","city":"CAPF","from":"ok","to":"damaged"},
+{"date":"2026-11-28","type":"spotter_news","text":"Dégradation de AVI_05, CAPF_01 et CAPF_07"},
 {"date":"2026-11-26","type":"status_change","id":"KAT_07","city":"KAT","zone":"Kathmandu-18","from":"destroyed","to":"ok"},
 {"date":"2026-11-26","type":"status_change","id":"KAT_18","city":"KAT","zone":"Kathmandu-15","from":"destroyed","to":"ok"},
 {"date":"2026-11-26","type":"new_invader","id":"LAP_60","city":"LAP"},

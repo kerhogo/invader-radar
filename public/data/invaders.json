@@ -1,5 +1,5 @@
 {
-"generated":"2026-11-28T13:11:57.119Z",
+"generated":"2026-11-29T13:35:10.981Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -466,13 +466,13 @@
 {"id":"BXL_40","city":"BXL","lat":50.8450508211,"lng":4.3486431515,"status":"damaged","points":30,"z1":"Bruxelles - Brussel","z2":"Bruxelles - Brussel"},
 {"id":"BXL_41","city":"BXL","lat":50.8509805499,"lng":4.3380913245,"status":"ok","points":50,"z2":"Molenbeek-Saint-Jean - Sint-Jans-Molenbeek"},
 {"id":"BXL_42","city":"BXL","lat":50.8510465742,"lng":4.3382028957,"status":"ok","points":30,"z2":"Molenbeek-Saint-Jean - Sint-Jans-Molenbeek"},
-{"id":"CAPF_01","city":"CAPF","lat":44.6929497948,"lng":-1.2331749563,"status":"ok","points":40},
+{"id":"CAPF_01","city":"CAPF","lat":44.6929497948,"lng":-1.2331749563,"status":"damaged","points":40},
 {"id":"CAPF_02","city":"CAPF","lat":44.655072976,"lng":-1.2540681393,"status":"destroyed","points":20},
 {"id":"CAPF_03","city":"CAPF","lat":44.6587346282,"lng":-1.2491374466,"status":"ok","points":20},
 {"id":"CAPF_04","city":"CAPF","lat":44.6223785756,"lng":-1.2472764881,"status":"destroyed","points":20},
 {"id":"CAPF_05","city":"CAPF","lat":44.6566532283,"lng":-1.2391355615,"status":"damaged","points":20},
 {"id":"CAPF_06","city":"CAPF","lat":44.6565151877,"lng":-1.2401288736,"status":"ok","points":40},
-{"id":"CAPF_07","city":"CAPF","lat":44.6525768732,"lng":-1.2424313004,"status":"ok","points":30},
+{"id":"CAPF_07","city":"CAPF","lat":44.6525768732,"lng":-1.2424313004,"status":"damaged","points":30},
 {"id":"CAPF_08","city":"CAPF","lat":44.6737494295,"lng":-1.2390827218,"status":"ok","points":50},
 {"id":"CAPF_09","city":"CAPF","lat":44.7135011978,"lng":-1.2107117556,"status":"destroyed","points":30},
 {"id":"CAPF_10","city":"CAPF","lat":44.6470945198,"lng":-1.2487144873,"status":"destroyed","points":40},
