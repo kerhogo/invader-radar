@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T13:35:10.981Z",
+  "generated": "2026-11-30T15:40:52.729Z",
   "sources": {
     "siwd": {
       "note": "Space Invaders World Database V06",
@@ -11,13 +11,13 @@
       "note": "0 nouveaux, 0 coords complétées"
     },
     "invanim": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "count": 49,
       "note": "positions de dernier recours, de précision variable (souvent une grille d'environ 20 m)"
     },
     "spotter": {
-      "date": "2026-11-29",
-      "count": 4563,
+      "date": "2026-11-30",
+      "count": 4564,
       "cities": 91,
       "perCity": {
         "SPACE": 2,
@@ -33,7 +33,7 @@
         "BXL": 42,
         "CHAR": 1,
         "RDU": 6,
-        "BDA": 45,
+        "BDA": 46,
         "BT": 11,
         "POTI": 53,
         "GRU": 3,
@@ -114,9 +114,9 @@
       }
     },
     "stats": {
-      "total": 4563,
-      "actifs": 3082,
-      "detruits": 1481,
+      "total": 4564,
+      "actifs": 3088,
+      "detruits": 1476,
       "localises": 4383,
       "interieur": 23,
       "villes": 91

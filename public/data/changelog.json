@@ -1,5 +1,13 @@
 {
 "entries":[
+{"date":"2026-11-30","type":"spotter_news","text":"Ajout d'un SI de l'invasion des Bermudes : BDA_47. Réactivation de VRN_06, VRN_07, VRN_08 et VRN_10. Dégradation de MARS_33"},
+{"date":"2026-11-30","type":"status_change","id":"MARS_33","city":"MARS","zone":"Thiers","from":"ok","to":"damaged"},
+{"date":"2026-11-30","type":"status_change","id":"VRN_06","city":"VRN","from":"destroyed","to":"ok"},
+{"date":"2026-11-30","type":"status_change","id":"VRN_07","city":"VRN","from":"wrecked","to":"ok"},
+{"date":"2026-11-30","type":"status_change","id":"VRN_08","city":"VRN","from":"destroyed","to":"ok"},
+{"date":"2026-11-30","type":"status_change","id":"VRN_10","city":"VRN","from":"destroyed","to":"ok"},
+{"date":"2026-11-30","type":"status_change","id":"VRN_12","city":"VRN","from":"destroyed","to":"ok"},
+{"date":"2026-11-30","type":"new_invader","id":"BDA_47","city":"BDA"},
 {"date":"2026-11-29","type":"status_change","id":"CAPF_01","city":"CAPF","from":"ok","to":"damaged"},
 {"date":"2026-11-29","type":"status_change","id":"CAPF_07","city":"CAPF","from":"ok","to":"damaged"},
 {"date":"2026-11-28","type":"spotter_news","text":"Dégradation de AVI_05, CAPF_01 et CAPF_07"},
