@@ -1,5 +1,5 @@
 {
-"generated":"2026-11-30T15:40:52.729Z",
+"generated":"2026-12-01T22:50:18.089Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -1269,7 +1269,7 @@
 {"id":"LAP_10","city":"LAP","status":"ok","points":20},
 {"id":"LAP_11","city":"LAP","status":"ok","points":30},
 {"id":"LAP_12","city":"LAP","status":"ok","points":20},
-{"id":"LAP_13","city":"LAP","status":"ok","points":0},
+{"id":"LAP_13","city":"LAP","status":"ok","points":30},
 {"id":"LAP_14","city":"LAP","status":"ok","points":30},
 {"id":"LAP_16","city":"LAP","status":"destroyed","points":50},
 {"id":"LAP_17","city":"LAP","status":"ok","points":30},
