@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:50:18.089Z",
+  "generated": "2026-12-03T04:00:51.017Z",
   "sources": {
     "siwd": {
       "note": "Space Invaders World Database V06",
@@ -11,12 +11,12 @@
       "note": "0 nouveaux, 0 coords complétées"
     },
     "invanim": {
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "count": 49,
       "note": "positions de dernier recours, de précision variable (souvent une grille d'environ 20 m)"
     },
     "spotter": {
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "count": 4564,
       "cities": 91,
       "perCity": {
