@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-04T05:23:55.967Z",
+"generated":"2026-12-05T13:32:17.155Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -2024,7 +2024,7 @@
 {"id":"MUN_01","city":"MUN","lat":48.1381267982,"lng":11.5422992797,"status":"ok","points":40,"z1":"8.2"},
 {"id":"MUN_02","city":"MUN","lat":48.1485699896,"lng":11.5644461151,"status":"ok","points":50,"z1":"Maxvorstadt"},
 {"id":"MUN_03","city":"MUN","lat":48.1317770907,"lng":11.5894469556,"status":"ok","points":30,"z1":"Au-Haidhausen"},
-{"id":"MUN_04","city":"MUN","lat":48.1343198678,"lng":11.5762175707,"status":"ok","points":30,"z1":"Altstadt-Lehel"},
+{"id":"MUN_04","city":"MUN","lat":48.1343198678,"lng":11.5762175707,"status":"damaged","points":30,"z1":"Altstadt-Lehel"},
 {"id":"MUN_05","city":"MUN","lat":48.1339836609,"lng":11.5678291641,"status":"ok","points":40,"z1":"Altstadt-Lehel"},
 {"id":"MUN_06","city":"MUN","lat":48.1585133312,"lng":11.5116716825,"status":"damaged","points":30,"z1":"Neuhausen-Nymphenburg"},
 {"id":"MUN_07","city":"MUN","lat":48.1222561256,"lng":11.5684027805,"status":"destroyed","points":20,"z1":"Ludwigsvorstadt-Isarvorstadt"},
@@ -2651,7 +2651,7 @@
 {"id":"PA_336","city":"PA","lat":48.890375123,"lng":2.353254477,"status":"ok","points":10,"z1":"Goutte-d'Or","z2":"18ème Ardt"},
 {"id":"PA_337","city":"PA","lat":48.8645744114,"lng":2.412635392,"status":"destroyed","points":20,"z1":"Charonne","z2":"20ème Ardt"},
 {"id":"PA_338","city":"PA","lat":48.8852603258,"lng":2.297315165,"status":"destroyed","points":10,"z1":"Plaine de Monceaux","z2":"17ème Ardt"},
-{"id":"PA_339","city":"PA","lat":48.8654321014,"lng":2.3947499003,"status":"damaged","points":10,"z1":"Père-Lachaise","z2":"20ème Ardt"},
+{"id":"PA_339","city":"PA","lat":48.8654321014,"lng":2.3947499003,"status":"ok","points":10,"z1":"Père-Lachaise","z2":"20ème Ardt"},
 {"id":"PA_340","city":"PA","lat":48.8535866799,"lng":2.3534951155,"status":"destroyed","points":50,"z1":"Notre-Dame","z2":"4ème Ardt"},
 {"id":"PA_341","city":"PA","lat":48.8604366583,"lng":2.3641102426,"status":"ok","points":50,"z1":"Archives","z2":"3ème Ardt"},
 {"id":"PA_342","city":"PA","lat":48.8790615827,"lng":2.3370384064,"status":"ok","points":30,"z1":"Saint-Georges","z2":"9ème Ardt"},
