@@ -1,5 +1,10 @@
 {
 "entries":[
+{"date":"2026-12-07","type":"new_invader","id":"LAP_15","city":"LAP"},
+{"date":"2026-12-07","type":"new_invader","id":"LAP_32","city":"LAP"},
+{"date":"2026-12-07","type":"new_invader","id":"LAP_61","city":"LAP"},
+{"date":"2026-12-07","type":"new_invader","id":"LAP_88","city":"LAP"},
+{"date":"2026-12-06","type":"spotter_news","text":"Ajout des derniers SI inconnus de l'invasion de la Laponie : LAP_15, LAP_32, LAP_61 et LAP_88"},
 {"date":"2026-12-05","type":"status_change","id":"MUN_04","city":"MUN","zone":"Altstadt-Lehel","from":"ok","to":"damaged"},
 {"date":"2026-12-05","type":"status_change","id":"PA_339","city":"PA","zone":"Père-Lachaise","from":"damaged","to":"ok"},
 {"date":"2026-11-30","type":"spotter_news","text":"Ajout d'un SI de l'invasion des Bermudes : BDA_47. Réactivation de VRN_06, VRN_07, VRN_08 et VRN_10. Dégradation de MARS_33"},

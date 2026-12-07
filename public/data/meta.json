@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T13:42:39.803Z",
+  "generated": "2026-12-07T15:37:18.466Z",
   "sources": {
     "siwd": {
       "note": "Space Invaders World Database V06",
@@ -7,17 +7,17 @@
       "count": 4406
     },
     "osm": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "note": "0 nouveaux, 0 coords complétées"
     },
     "invanim": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "count": 49,
       "note": "positions de dernier recours, de précision variable (souvent une grille d'environ 20 m)"
     },
     "spotter": {
-      "date": "2026-12-06",
-      "count": 4564,
+      "date": "2026-12-07",
+      "count": 4568,
       "cities": 91,
       "perCity": {
         "SPACE": 2,
@@ -99,7 +99,7 @@
         "FAO": 4,
         "LJU": 42,
         "HALM": 2,
-        "LAP": 85,
+        "LAP": 89,
         "STK": 19,
         "VSB": 3,
         "ANZR": 4,
@@ -114,8 +114,8 @@
       }
     },
     "stats": {
-      "total": 4564,
-      "actifs": 3088,
+      "total": 4568,
+      "actifs": 3092,
       "detruits": 1476,
       "localises": 4383,
       "interieur": 23,

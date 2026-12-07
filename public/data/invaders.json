@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-06T13:42:39.803Z",
+"generated":"2026-12-07T15:37:18.466Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -1271,6 +1271,7 @@
 {"id":"LAP_12","city":"LAP","status":"ok","points":20},
 {"id":"LAP_13","city":"LAP","status":"ok","points":30},
 {"id":"LAP_14","city":"LAP","status":"ok","points":30},
+{"id":"LAP_15","city":"LAP","status":"unknown","points":0},
 {"id":"LAP_16","city":"LAP","status":"destroyed","points":50},
 {"id":"LAP_17","city":"LAP","status":"ok","points":30},
 {"id":"LAP_18","city":"LAP","status":"ok","points":40},
@@ -1287,6 +1288,7 @@
 {"id":"LAP_29","city":"LAP","status":"ok","points":20},
 {"id":"LAP_30","city":"LAP","status":"ok","points":50},
 {"id":"LAP_31","city":"LAP","status":"ok","points":30},
+{"id":"LAP_32","city":"LAP","status":"unknown","points":0},
 {"id":"LAP_33","city":"LAP","status":"ok","points":40},
 {"id":"LAP_34","city":"LAP","status":"ok","points":50},
 {"id":"LAP_35","city":"LAP","status":"ok","points":30},
@@ -1315,6 +1317,7 @@
 {"id":"LAP_58","city":"LAP","status":"ok","points":40},
 {"id":"LAP_59","city":"LAP","status":"ok","points":50},
 {"id":"LAP_60","city":"LAP","status":"ok","points":30},
+{"id":"LAP_61","city":"LAP","status":"unknown","points":0},
 {"id":"LAP_62","city":"LAP","status":"ok","points":50},
 {"id":"LAP_63","city":"LAP","status":"ok","points":20},
 {"id":"LAP_64","city":"LAP","status":"ok","points":30},
@@ -1341,6 +1344,7 @@
 {"id":"LAP_85","city":"LAP","status":"ok","points":30},
 {"id":"LAP_86","city":"LAP","status":"ok","points":30},
 {"id":"LAP_87","city":"LAP","status":"ok","points":30},
+{"id":"LAP_88","city":"LAP","status":"ok","points":40},
 {"id":"LAP_89","city":"LAP","status":"ok","points":20},
 {"id":"LBR_01","city":"LBR","lat":43.8578844961,"lng":5.5567263815,"status":"ok","points":40,"z1":"Saint-Martin-de-Castillon","z2":"Apt"},
 {"id":"LBR_02","city":"LBR","lat":43.8682998773,"lng":5.1430390458,"status":"damaged","points":50,"z1":"Maubec","z2":"Apt"},
@@ -4656,7 +4660,7 @@
 "VSB":{"name":"Visby","lat":57.41748,"lng":18.59467,"count":3,"flag":"🇸🇪","country":"Suède","continent":"Europe","official":3,"outline":true,"reach":65},
 "WN":{"name":"Vienna","lat":48.20789,"lng":16.36574,"count":56,"flag":"🇦🇹","country":"Autriche","continent":"Europe","official":56,"zones":true},
 "BDA":{"name":"Bermuda","lat":0,"lng":0,"count":46,"flag":"🌍","country":"Ailleurs","continent":"Ailleurs","official":47},
-"LAP":{"name":"Lapland","lat":66.98117,"lng":19.77746,"count":85,"flag":"🇸🇪","country":"Suède","continent":"Europe","official":89,"outline":true,"reach":300},
+"LAP":{"name":"Lapland","lat":66.98117,"lng":19.77746,"count":89,"flag":"🇸🇪","country":"Suède","continent":"Europe","official":89,"outline":true,"reach":300},
 "STK":{"name":"Stockholm","lat":59.33377,"lng":17.98038,"count":19,"flag":"🇸🇪","country":"Suède","continent":"Europe","official":19,"outline":true,"reach":18}
 }
 }
