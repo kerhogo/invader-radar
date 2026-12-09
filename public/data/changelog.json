@@ -1,5 +1,6 @@
 {
 "entries":[
+{"date":"2026-12-09","type":"status_change","id":"LAP_32","city":"LAP","from":"unknown","to":"ok"},
 {"date":"2026-12-08","type":"status_change","id":"PA_1234","city":"PA","zone":"Dammartin-sur-Tigeaux","from":"ok","to":"destroyed"},
 {"date":"2026-12-07","type":"new_invader","id":"LAP_15","city":"LAP"},
 {"date":"2026-12-07","type":"new_invader","id":"LAP_32","city":"LAP"},
