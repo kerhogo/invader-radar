@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-12T19:51:05.282Z",
+"generated":"2026-12-13T19:17:12.899Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -4097,7 +4097,7 @@
 {"id":"ROM_02","city":"ROM","lat":41.8781656642,"lng":12.5417763827,"status":"destroyed","points":50,"z1":"Municipio Roma V","z2":"Roma"},
 {"id":"ROM_03","city":"ROM","lat":41.8928758083,"lng":12.5157337247,"status":"ok","points":50,"z1":"Municipio Roma II","z2":"Roma"},
 {"id":"ROM_04","city":"ROM","lat":41.8884977055,"lng":12.5287910464,"status":"ok","points":50,"z1":"Municipio Roma V","z2":"Roma"},
-{"id":"ROM_05","city":"ROM","lat":41.8999628339,"lng":12.5168588373,"status":"ok","points":50,"z1":"Municipio Roma II","z2":"Roma"},
+{"id":"ROM_05","city":"ROM","lat":41.8999628339,"lng":12.5168588373,"status":"damaged","points":50,"z1":"Municipio Roma II","z2":"Roma"},
 {"id":"ROM_06","city":"ROM","lat":41.9183963734,"lng":12.4789297679,"status":"destroyed","points":50,"z1":"Municipio Roma II","z2":"Roma"},
 {"id":"ROM_07","city":"ROM","lat":41.8634245592,"lng":12.4804464608,"status":"ok","points":50,"z1":"Municipio Roma VIII","z2":"Roma"},
 {"id":"ROM_08","city":"ROM","lat":41.8956230238,"lng":12.5043283007,"status":"destroyed","points":50,"z1":"Municipio Roma I","z2":"Roma"},
