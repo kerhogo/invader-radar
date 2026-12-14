@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-13T19:17:12.899Z",
+"generated":"2026-12-14T21:05:52.691Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -14,7 +14,7 @@
 {"id":"AMI_01","city":"AMI","lat":49.890601,"lng":2.29076,"status":"ok","points":50},
 {"id":"AMI_02","city":"AMI","lat":49.894323,"lng":2.292302,"status":"ok","points":20},
 {"id":"AMI_03","city":"AMI","lat":49.895053,"lng":2.296146,"status":"ok","points":30},
-{"id":"AMI_04","city":"AMI","lat":49.897786,"lng":2.301748,"status":"ok","points":30},
+{"id":"AMI_04","city":"AMI","lat":49.897786,"lng":2.301748,"status":"damaged","points":30},
 {"id":"AMI_05","city":"AMI","lat":49.900113,"lng":2.308333,"status":"ok","points":50},
 {"id":"AMI_06","city":"AMI","lat":49.900926,"lng":2.301384,"status":"ok","points":50},
 {"id":"AMI_07","city":"AMI","lat":49.905123,"lng":2.297933,"status":"ok","points":30},
@@ -2034,7 +2034,7 @@
 {"id":"MUN_07","city":"MUN","lat":48.1222561256,"lng":11.5684027805,"status":"destroyed","points":20,"z1":"Ludwigsvorstadt-Isarvorstadt"},
 {"id":"MUN_08","city":"MUN","lat":48.1332887944,"lng":11.5331827945,"status":"damaged","points":50,"z1":"8.2"},
 {"id":"MUN_09","city":"MUN","lat":48.1563395882,"lng":11.5312997931,"status":"ok","points":20,"z1":"Neuhausen-Nymphenburg"},
-{"id":"MUN_10","city":"MUN","lat":48.1311776447,"lng":11.5664031016,"status":"ok","points":50,"z1":"Ludwigsvorstadt-Isarvorstadt"},
+{"id":"MUN_10","city":"MUN","lat":48.1311776447,"lng":11.5664031016,"status":"hidden","points":50,"z1":"Ludwigsvorstadt-Isarvorstadt"},
 {"id":"MUN_11","city":"MUN","lat":48.1196506989,"lng":11.5566491053,"status":"ok","points":40,"z1":"Sendling"},
 {"id":"MUN_12","city":"MUN","lat":48.1475809068,"lng":11.5765916384,"status":"ok","points":50,"z1":"Maxvorstadt"},
 {"id":"MUN_13","city":"MUN","lat":48.1489331655,"lng":11.5802219253,"status":"ok","points":20,"z1":"Maxvorstadt"},
