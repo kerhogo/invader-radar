@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-16T00:34:12.643Z",
+"generated":"2026-12-16T15:34:09.152Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -2623,7 +2623,7 @@
 {"id":"PA_304","city":"PA","lat":48.8332528183,"lng":2.3544612013,"status":"destroyed","points":20,"z1":"Salpêtrière","z2":"13ème Ardt"},
 {"id":"PA_305","city":"PA","lat":48.8427787272,"lng":2.3554657344,"status":"damaged","points":20,"z1":"Jardin-des-Plantes","z2":"5ème Ardt"},
 {"id":"PA_306","city":"PA","lat":48.7748426944,"lng":2.3466901753,"status":"destroyed","points":50,"z1":"L'Haÿ-les-Roses","z2":"L'Haÿ-les-Roses"},
-{"id":"PA_307","city":"PA","lat":48.8686820507,"lng":2.389385594,"status":"damaged","points":30,"z1":"Belleville","z2":"20ème Ardt"},
+{"id":"PA_307","city":"PA","lat":48.8686820507,"lng":2.389385594,"status":"wrecked","points":30,"z1":"Belleville","z2":"20ème Ardt"},
 {"id":"PA_308","city":"PA","lat":48.8414200512,"lng":2.2252935431,"status":"ok","points":10,"z1":"Boulogne-Billancourt","z2":"Boulogne-Billancourt"},
 {"id":"PA_309","city":"PA","lat":48.8768491778,"lng":2.2827871862,"status":"destroyed","points":20,"z1":"Porte-Dauphine","z2":"16ème Ardt"},
 {"id":"PA_310","city":"PA","lat":48.8374400229,"lng":2.2553122888,"status":"ok","points":20,"z1":"Auteuil","z2":"16ème Ardt"},

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:34:12.643Z",
+  "generated": "2026-12-16T15:34:09.152Z",
   "sources": {
     "siwd": {
       "note": "Space Invaders World Database V06",
@@ -115,8 +115,8 @@
     },
     "stats": {
       "total": 4568,
-      "actifs": 3091,
-      "detruits": 1477,
+      "actifs": 3090,
+      "detruits": 1478,
       "localises": 4465,
       "interieur": 23,
       "villes": 91

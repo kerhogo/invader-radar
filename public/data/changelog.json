@@ -1,5 +1,6 @@
 {
 "entries":[
+{"date":"2026-12-16","type":"status_change","id":"PA_307","city":"PA","zone":"Belleville","from":"damaged","to":"wrecked"},
 {"date":"2026-12-14","type":"status_change","id":"AMI_04","city":"AMI","from":"ok","to":"damaged"},
 {"date":"2026-12-14","type":"status_change","id":"MUN_10","city":"MUN","zone":"Ludwigsvorstadt-Isarvorstadt","from":"ok","to":"hidden"},
 {"date":"2026-12-13","type":"status_change","id":"ROM_05","city":"ROM","zone":"Municipio Roma II","from":"ok","to":"damaged"},
