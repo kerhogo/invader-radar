@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-16T15:34:09.152Z",
+"generated":"2026-12-17T11:07:34.302Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -3119,7 +3119,7 @@
 {"id":"PA_800","city":"PA","lat":48.8658734503,"lng":2.3435008421,"status":"ok","points":50,"z1":"Mail","z2":"2ème Ardt"},
 {"id":"PA_801","city":"PA","lat":48.8571574149,"lng":2.3316363553,"status":"ok","points":20,"z1":"Saint-Thomas-d'Aquin","z2":"7ème Ardt"},
 {"id":"PA_802","city":"PA","lat":48.8527005807,"lng":2.3338177251,"status":"destroyed","points":50,"z1":"Saint-Germain-des-Prés","z2":"6ème Ardt"},
-{"id":"PA_803","city":"PA","lat":48.8525949306,"lng":2.3392763613,"status":"ok","points":10,"z1":"Monnaie","z2":"6ème Ardt"},
+{"id":"PA_803","city":"PA","lat":48.8525949306,"lng":2.3392763613,"status":"hidden","points":10,"z1":"Monnaie","z2":"6ème Ardt"},
 {"id":"PA_804","city":"PA","lat":48.8206783761,"lng":2.3756290167,"status":"destroyed","points":20,"z1":"Gare","z2":"13ème Ardt"},
 {"id":"PA_805","city":"PA","lat":48.8206126328,"lng":2.3753552887,"status":"destroyed","points":20,"z1":"Gare","z2":"13ème Ardt"},
 {"id":"PA_806","city":"PA","lat":48.8206640128,"lng":2.3755671034,"status":"destroyed","points":20,"z1":"Gare","z2":"13ème Ardt"},
