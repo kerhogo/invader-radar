@@ -1,5 +1,7 @@
 {
 "entries":[
+{"date":"2026-12-18","type":"new_invader","id":"BDA_43","city":"BDA"},
+{"date":"2026-12-17","type":"spotter_news","text":"Ajout du dernier SI manquant de l'invasion des Bermudes : BDA_43"},
 {"date":"2026-12-17","type":"status_change","id":"PA_803","city":"PA","zone":"Monnaie","from":"ok","to":"hidden"},
 {"date":"2026-12-16","type":"status_change","id":"PA_307","city":"PA","zone":"Belleville","from":"damaged","to":"wrecked"},
 {"date":"2026-12-14","type":"status_change","id":"AMI_04","city":"AMI","from":"ok","to":"damaged"},

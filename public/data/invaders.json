@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-17T11:07:34.302Z",
+"generated":"2026-12-18T10:44:18.475Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -242,6 +242,7 @@
 {"id":"BDA_40","city":"BDA","status":"ok","points":100},
 {"id":"BDA_41","city":"BDA","status":"ok","points":30},
 {"id":"BDA_42","city":"BDA","status":"ok","points":30},
+{"id":"BDA_43","city":"BDA","status":"ok","points":100},
 {"id":"BDA_44","city":"BDA","status":"ok","points":50},
 {"id":"BDA_45","city":"BDA","status":"ok","points":50},
 {"id":"BDA_46","city":"BDA","status":"ok","points":30},
@@ -4659,7 +4660,7 @@
 "VRS":{"name":"Versailles","lat":48.80571,"lng":2.12807,"count":42,"flag":"🇫🇷","country":"France","continent":"Europe","official":42,"zones":true},
 "VSB":{"name":"Visby","lat":57.41748,"lng":18.59467,"count":3,"flag":"🇸🇪","country":"Suède","continent":"Europe","official":3,"outline":true,"reach":65},
 "WN":{"name":"Vienna","lat":48.20789,"lng":16.36574,"count":56,"flag":"🇦🇹","country":"Autriche","continent":"Europe","official":56,"zones":true},
-"BDA":{"name":"Bermuda","lat":0,"lng":0,"count":46,"flag":"🌍","country":"Ailleurs","continent":"Ailleurs","official":47},
+"BDA":{"name":"Bermuda","lat":0,"lng":0,"count":47,"flag":"🌍","country":"Ailleurs","continent":"Ailleurs","official":47},
 "LAP":{"name":"Lapland","lat":66.98117,"lng":19.77746,"count":89,"flag":"🇸🇪","country":"Suède","continent":"Europe","official":89,"outline":true,"reach":300},
 "STK":{"name":"Stockholm","lat":59.33377,"lng":17.98038,"count":19,"flag":"🇸🇪","country":"Suède","continent":"Europe","official":19,"outline":true,"reach":18}
 }
