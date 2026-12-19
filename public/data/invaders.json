@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-18T10:44:18.475Z",
+"generated":"2026-12-19T10:13:39.221Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -3916,6 +3916,9 @@
 {"id":"PA_1596","city":"PA","status":"ok","points":40,"lat":48.888958,"lng":2.392835,"z1":"Pont-de-Flandre","z2":"19ème Ardt"},
 {"id":"PA_1597","city":"PA","status":"ok","points":30,"lat":48.845803,"lng":2.385343,"z1":"Picpus","z2":"12ème Ardt"},
 {"id":"PA_1598","city":"PA","status":"ok","points":30,"lat":48.8935301,"lng":2.392952,"z1":"Pont-de-Flandre","z2":"19ème Ardt"},
+{"id":"PA_1599","city":"PA","status":"ok","points":20},
+{"id":"PA_1600","city":"PA","status":"ok","points":50},
+{"id":"PA_1601","city":"PA","status":"ok","points":40},
 {"id":"PAU_01","city":"PAU","lat":43.2965179508,"lng":-0.3728932387,"status":"ok","points":10,"z1":"Centre Ville"},
 {"id":"PAU_02","city":"PAU","lat":43.2953874741,"lng":-0.3720462959,"status":"ok","points":10,"z1":"Centre Ville"},
 {"id":"PAU_03","city":"PAU","lat":43.2993559224,"lng":-0.3668767624,"status":"ok","points":10,"z1":"Centre Ville"},
@@ -4638,7 +4641,7 @@
 "NY":{"name":"New York","lat":40.72928,"lng":-73.98723,"count":219,"flag":"🇺🇸","country":"États-Unis","continent":"Amérique du Nord","official":219,"zones":true},
 "ORLN":{"name":"Orléans","lat":47.87342,"lng":1.91224,"count":12,"flag":"🇫🇷","country":"France","continent":"Europe","official":12,"outline":true,"reach":8},
 "PAU":{"name":"Pau","lat":43.29854,"lng":-0.3698,"count":10,"flag":"🇫🇷","country":"France","continent":"Europe","official":10,"zones":true},
-"PA":{"name":"Paris","lat":48.85926,"lng":2.3558,"count":1598,"flag":"🇫🇷","country":"France","continent":"Europe","official":1598,"zones":true},
+"PA":{"name":"Paris","lat":48.85926,"lng":2.3558,"count":1601,"flag":"🇫🇷","country":"France","continent":"Europe","official":1601,"zones":true},
 "POTI":{"name":"Potosi","lat":-19.53395,"lng":-65.75545,"count":53,"flag":"🇧🇴","country":"Bolivie","continent":"Amérique du Sud","official":53,"outline":true,"reach":38},
 "PRP":{"name":"Perpignan","lat":42.69905,"lng":2.90457,"count":8,"flag":"🇫🇷","country":"France","continent":"Europe","official":8,"outline":true,"reach":9},
 "PRT":{"name":"Perth","lat":-31.96429,"lng":115.82975,"count":26,"flag":"🇦🇺","country":"Australie","continent":"Océanie","official":26,"zones":true},

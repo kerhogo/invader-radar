@@ -1,5 +1,9 @@
 {
 "entries":[
+{"date":"2026-12-19","type":"new_invader","id":"PA_1599","city":"PA"},
+{"date":"2026-12-19","type":"new_invader","id":"PA_1600","city":"PA"},
+{"date":"2026-12-19","type":"new_invader","id":"PA_1601","city":"PA"},
+{"date":"2026-12-18","type":"spotter_news","text":"Ajout des trois derniers SI parisiens: PA_1599, PA_1600 et PA_1601"},
 {"date":"2026-12-18","type":"new_invader","id":"BDA_43","city":"BDA"},
 {"date":"2026-12-17","type":"spotter_news","text":"Ajout du dernier SI manquant de l'invasion des Bermudes : BDA_43"},
 {"date":"2026-12-17","type":"status_change","id":"PA_803","city":"PA","zone":"Monnaie","from":"ok","to":"hidden"},
