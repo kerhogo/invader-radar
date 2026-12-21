@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-20T10:19:18.730Z",
+"generated":"2026-12-21T12:01:58.864Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -734,7 +734,7 @@
 {"id":"FTBL_44","city":"FTBL","lat":48.4061176097,"lng":2.7021606546,"status":"ok","points":50,"z1":"Fontainebleau","z2":"Fontainebleau"},
 {"id":"FTBL_45","city":"FTBL","lat":48.3966590342,"lng":2.7850125742,"status":"ok","points":30,"z1":"Thomery","z2":"Fontainebleau"},
 {"id":"FTBL_46","city":"FTBL","lat":48.3162641425,"lng":2.6930271604,"status":"damaged","points":30,"z1":"Grez-sur-Loing","z2":"Fontainebleau"},
-{"id":"GNV_01","city":"GNV","lat":46.2039835668,"lng":6.1364370061,"status":"ok","points":10,"z1":"Jonction"},
+{"id":"GNV_01","city":"GNV","lat":46.2039835668,"lng":6.1364370061,"status":"destroyed","points":10,"z1":"Jonction"},
 {"id":"GNV_02","city":"GNV","lat":46.2041103798,"lng":6.1376805585,"status":"ok","points":10,"z1":"Jonction"},
 {"id":"GNV_03","city":"GNV","lat":46.2017655504,"lng":6.1396023809,"status":"ok","points":10,"z1":"Cité"},
 {"id":"GNV_04","city":"GNV","lat":46.201205965,"lng":6.1393094177,"status":"ok","points":10,"z1":"Jonction"},
@@ -3869,7 +3869,7 @@
 {"id":"PA_1549","city":"PA","lat":48.861652,"lng":2.382464,"status":"ok","points":50,"z1":"Saint-Ambroise","z2":"11ème Ardt"},
 {"id":"PA_1550","city":"PA","lat":48.852395,"lng":2.343334,"status":"ok","points":20,"z1":"Monnaie","z2":"6ème Ardt"},
 {"id":"PA_1551","city":"PA","lat":48.850126,"lng":2.349685,"status":"ok","points":50,"z1":"Saint-Victor","z2":"5ème Ardt"},
-{"id":"PA_1552","city":"PA","lat":48.861483,"lng":2.356494,"status":"ok","points":50,"z1":"Sainte-Avoie","z2":"3ème Ardt"},
+{"id":"PA_1552","city":"PA","lat":48.861483,"lng":2.356494,"status":"destroyed","points":50,"z1":"Sainte-Avoie","z2":"3ème Ardt"},
 {"id":"PA_1553","city":"PA","lat":48.863158,"lng":2.351554,"status":"ok","points":50,"z1":"Sainte-Avoie","z2":"3ème Ardt"},
 {"id":"PA_1554","city":"PA","lat":48.846367,"lng":2.392248,"status":"ok","points":40,"z1":"Picpus","z2":"12ème Ardt"},
 {"id":"PA_1555","city":"PA","lat":48.850598,"lng":2.406258,"status":"destroyed","points":40,"z1":"Charonne","z2":"20ème Ardt"},
