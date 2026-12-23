@@ -1,5 +1,6 @@
 {
 "entries":[
+{"date":"2026-12-23","type":"status_change","id":"LDN_53","city":"LDN","zone":"Royal Borough of Kensington and Chelsea","from":"damaged","to":"destroyed"},
 {"date":"2026-12-21","type":"status_change","id":"GNV_01","city":"GNV","zone":"Jonction","from":"ok","to":"destroyed"},
 {"date":"2026-12-21","type":"status_change","id":"PA_1552","city":"PA","zone":"Sainte-Avoie","from":"ok","to":"destroyed"},
 {"date":"2026-12-20","type":"spotter_news","text":"Dégradation de GNV_08. Destruction de GNV_01 et PA_1552"},
