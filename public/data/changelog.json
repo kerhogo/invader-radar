@@ -1,5 +1,10 @@
 {
 "entries":[
+{"date":"2026-12-24","type":"status_change","id":"MAN_05","city":"MAN","zone":"Manchester","from":"ok","to":"damaged"},
+{"date":"2026-12-24","type":"status_change","id":"MAN_13","city":"MAN","zone":"Manchester","from":"ok","to":"damaged"},
+{"date":"2026-12-24","type":"status_change","id":"MAN_26","city":"MAN","zone":"Manchester","from":"ok","to":"damaged"},
+{"date":"2026-12-24","type":"status_change","id":"MAN_29","city":"MAN","zone":"Manchester","from":"ok","to":"damaged"},
+{"date":"2026-12-23","type":"spotter_news","text":"Dégradation de MAN_05, MAN_10 et MAN_13"},
 {"date":"2026-12-23","type":"status_change","id":"LDN_53","city":"LDN","zone":"Royal Borough of Kensington and Chelsea","from":"damaged","to":"destroyed"},
 {"date":"2026-12-21","type":"status_change","id":"GNV_01","city":"GNV","zone":"Jonction","from":"ok","to":"destroyed"},
 {"date":"2026-12-21","type":"status_change","id":"PA_1552","city":"PA","zone":"Sainte-Avoie","from":"ok","to":"destroyed"},
@@ -371,8 +376,6 @@
 {"date":"2026-08-03","type":"status_change","id":"BGK_11","city":"BGK","zone":"แขวงสีลม","from":"ok","to":"wrecked"},
 {"date":"2026-07-31","type":"status_change","id":"BGK_26","city":"BGK","zone":"แขวงสีลม","from":"ok","to":"destroyed"},
 {"date":"2026-07-29","type":"status_change","id":"PA_860","city":"PA","zone":"Halles","from":"damaged","to":"hidden"},
-{"date":"2026-07-28","type":"status_change","id":"GNV_23","city":"GNV","zone":"Grottes et Saint-Gervais","from":"ok","to":"damaged"},
-{"date":"2026-07-27","type":"status_change","id":"ROM_06","city":"ROM","zone":"Municipio Roma II","from":"ok","to":"destroyed"},
 {"date":"2026-07-26","type":"spotter_news","text":"Dégradation de PA_299. Destruction de ROM_06"},
 {"date":"2026-07-23","type":"spotter_news","text":"Destruction de LJU_19"},
 {"date":"2026-07-22","type":"spotter_news","text":"Destruction de PA_497"},
