@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-26T11:08:55.777Z",
+"generated":"2026-12-27T11:20:24.443Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -2736,7 +2736,7 @@
 {"id":"PA_416","city":"PA","lat":48.8716356957,"lng":2.3632892864,"status":"ok","points":10,"z1":"Porte-Saint-Martin","z2":"10ème Ardt"},
 {"id":"PA_417","city":"PA","lat":48.8648196187,"lng":2.364477123,"status":"destroyed","points":50,"z1":"Enfants-Rouges","z2":"3ème Ardt"},
 {"id":"PA_418","city":"PA","lat":48.9014566164,"lng":2.3443194191,"status":"ok","points":10,"z1":"Saint-Ouen-sur-Seine","z2":"Saint-Ouen-sur-Seine"},
-{"id":"PA_419","city":"PA","lat":48.8583536733,"lng":2.4152448384,"status":"ok","points":10,"z1":"Bagnolet","z2":"Bagnolet"},
+{"id":"PA_419","city":"PA","lat":48.8583536733,"lng":2.4152448384,"status":"destroyed","points":10,"z1":"Bagnolet","z2":"Bagnolet"},
 {"id":"PA_420","city":"PA","lat":48.9092916864,"lng":2.3358920303,"status":"ok","points":10,"z1":"Saint-Ouen-sur-Seine","z2":"Saint-Ouen-sur-Seine"},
 {"id":"PA_421","city":"PA","lat":48.8647477013,"lng":2.3957024267,"status":"ok","points":20,"z1":"Père-Lachaise","z2":"20ème Ardt"},
 {"id":"PA_422","city":"PA","lat":48.8312950411,"lng":2.3691824458,"status":"ok","points":10,"z1":"Gare","z2":"13ème Ardt"},
@@ -4539,7 +4539,7 @@
 {"id":"WN_20","city":"WN","lat":48.2176999811,"lng":16.3650027315,"status":"ok","points":20,"z1":"Katastralgemeinde Alsergrund","z2":"Alsergrund"},
 {"id":"WN_21","city":"WN","lat":48.2179445709,"lng":16.3618490143,"status":"ok","points":20,"z1":"Katastralgemeinde Alsergrund","z2":"Alsergrund"},
 {"id":"WN_22","city":"WN","lat":48.20394002,"lng":16.3735245091,"status":"ok","points":10,"z1":"Katastralgemeinde Innere Stadt","z2":"Innere Stadt"},
-{"id":"WN_23","city":"WN","lat":48.2091987224,"lng":16.3765870803,"status":"ok","points":20,"z1":"Katastralgemeinde Innere Stadt","z2":"Innere Stadt"},
+{"id":"WN_23","city":"WN","lat":48.2091987224,"lng":16.3765870803,"status":"damaged","points":20,"z1":"Katastralgemeinde Innere Stadt","z2":"Innere Stadt"},
 {"id":"WN_24","city":"WN","lat":48.2124711747,"lng":16.3744257611,"status":"ok","points":20,"z1":"Katastralgemeinde Innere Stadt","z2":"Innere Stadt"},
 {"id":"WN_25","city":"WN","lat":48.2150446994,"lng":16.3704930983,"status":"damaged","points":30,"z1":"Katastralgemeinde Innere Stadt","z2":"Innere Stadt"},
 {"id":"WN_26","city":"WN","lat":48.2183843821,"lng":16.3701161929,"status":"damaged","points":20,"z1":"Katastralgemeinde Innere Stadt","z2":"Innere Stadt"},
