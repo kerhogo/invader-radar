@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-28T13:22:09.445Z",
+"generated":"2026-12-29T12:47:23.213Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -2909,7 +2909,7 @@
 {"id":"PA_589","city":"PA","lat":48.874408122,"lng":2.3861202556,"status":"ok","points":20,"z1":"Combat","z2":"19ème Ardt"},
 {"id":"PA_590","city":"PA","lat":48.8636301695,"lng":2.3492613298,"status":"ok","points":50,"z1":"Halles","z2":"1er Ardt"},
 {"id":"PA_591","city":"PA","lat":48.8690662627,"lng":2.3730199368,"status":"ok","points":20,"z1":"Folie-Méricourt","z2":"11ème Ardt"},
-{"id":"PA_592","city":"PA","lat":48.8490987185,"lng":2.3341624413,"status":"ok","points":20,"z1":"Odéon","z2":"6ème Ardt"},
+{"id":"PA_592","city":"PA","lat":48.8490987185,"lng":2.3341624413,"status":"hidden","points":20,"z1":"Odéon","z2":"6ème Ardt"},
 {"id":"PA_593","city":"PA","lat":48.8365018186,"lng":2.278571742,"status":"ok","points":20,"z1":"Javel","z2":"15ème Ardt"},
 {"id":"PA_594","city":"PA","lat":48.8366481758,"lng":2.2787700998,"status":"ok","points":30,"z1":"Javel","z2":"15ème Ardt"},
 {"id":"PA_595","city":"PA","lat":48.8379668479,"lng":2.2819287658,"status":"ok","points":10,"z1":"Javel","z2":"15ème Ardt"},

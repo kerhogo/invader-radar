@@ -1,5 +1,6 @@
 {
 "entries":[
+{"date":"2026-12-29","type":"status_change","id":"PA_592","city":"PA","zone":"Odéon","from":"ok","to":"hidden"},
 {"date":"2026-12-27","type":"status_change","id":"PA_419","city":"PA","zone":"Bagnolet","from":"ok","to":"destroyed"},
 {"date":"2026-12-27","type":"status_change","id":"WN_23","city":"WN","zone":"Katastralgemeinde Innere Stadt","from":"ok","to":"damaged"},
 {"date":"2026-12-24","type":"status_change","id":"MAN_05","city":"MAN","zone":"Manchester","from":"ok","to":"damaged"},
@@ -375,7 +376,6 @@
 {"date":"2026-08-06","type":"status_change","id":"LDN_91","city":"LDN","zone":"City of Westminster","from":"ok","to":"destroyed"},
 {"date":"2026-08-06","type":"status_change","id":"PA_860","city":"PA","zone":"Halles","from":"damaged","to":"hidden"},
 {"date":"2026-08-06","type":"status_change","id":"ROM_06","city":"ROM","zone":"Municipio Roma II","from":"ok","to":"destroyed"},
-{"date":"2026-08-03","type":"status_change","id":"BGK_11","city":"BGK","zone":"แขวงสีลม","from":"ok","to":"wrecked"},
 {"date":"2026-07-26","type":"spotter_news","text":"Dégradation de PA_299. Destruction de ROM_06"},
 {"date":"2026-07-23","type":"spotter_news","text":"Destruction de LJU_19"},
 {"date":"2026-07-22","type":"spotter_news","text":"Destruction de PA_497"},
