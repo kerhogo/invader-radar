@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-29T12:47:23.213Z",
+"generated":"2026-12-30T12:04:38.536Z",
 "items":[
 {"id":"AIX_01","city":"AIX","lat":43.5285840236,"lng":5.4431859342,"status":"ok","points":10},
 {"id":"AIX_02","city":"AIX","lat":43.5308733553,"lng":5.447449928,"status":"ok","points":10},
@@ -3366,7 +3366,7 @@
 {"id":"PA_1046","city":"PA","lat":48.8651234848,"lng":2.3584401198,"status":"ok","points":30,"z1":"Arts-et-Métiers","z2":"3ème Ardt"},
 {"id":"PA_1047","city":"PA","lat":48.8655584587,"lng":2.3747760327,"status":"ok","points":50,"z1":"Folie-Méricourt","z2":"11ème Ardt"},
 {"id":"PA_1048","city":"PA","lat":48.7654077546,"lng":2.3439822623,"status":"destroyed","points":30,"z1":"Chevilly-Larue","z2":"Chevilly-Larue"},
-{"id":"PA_1049","city":"PA","lat":48.8626876362,"lng":2.3533730741,"status":"ok","points":30,"z1":"Sainte-Avoie","z2":"3ème Ardt"},
+{"id":"PA_1049","city":"PA","lat":48.8626876362,"lng":2.3533730741,"status":"destroyed","points":30,"z1":"Sainte-Avoie","z2":"3ème Ardt"},
 {"id":"PA_1050","city":"PA","lat":48.8830703763,"lng":2.3494422747,"status":"ok","points":30,"z1":"Rochechouart","z2":"9ème Ardt"},
 {"id":"PA_1051","city":"PA","lat":48.8551805534,"lng":2.3394096974,"status":"ok","points":100,"z1":"Monnaie","z2":"6ème Ardt"},
 {"id":"PA_1052","city":"PA","lat":48.8875032015,"lng":2.347277908,"status":"ok","points":20,"z1":"Clignancourt","z2":"18ème Ardt"},
@@ -3667,7 +3667,7 @@
 {"id":"PA_1347","city":"PA","lat":48.866939332,"lng":2.3620534096,"status":"ok","points":30,"z1":"Arts-et-Métiers","z2":"3ème Ardt"},
 {"id":"PA_1348","city":"PA","lat":48.8181878582,"lng":2.4242616505,"status":"ok","points":30,"z1":"Saint-Maurice","z2":"Saint-Maurice"},
 {"id":"PA_1349","city":"PA","lat":48.8302533107,"lng":2.3343609597,"status":"ok","points":20,"z1":"Parc-de-Montsouris","z2":"14ème Ardt"},
-{"id":"PA_1350","city":"PA","lat":48.8472162404,"lng":2.317929498,"status":"ok","points":50,"z1":"Notre-Dame-des-Champs","z2":"6ème Ardt"},
+{"id":"PA_1350","city":"PA","lat":48.8472162404,"lng":2.317929498,"status":"hidden","points":50,"z1":"Notre-Dame-des-Champs","z2":"6ème Ardt"},
 {"id":"PA_1351","city":"PA","lat":48.8417694613,"lng":2.3256074132,"status":"ok","points":30,"z1":"Montparnasse","z2":"14ème Ardt"},
 {"id":"PA_1352","city":"PA","lat":48.8255723006,"lng":2.3601055446,"status":"ok","points":40,"z1":"Maison-Blanche","z2":"13ème Ardt"},
 {"id":"PA_1353","city":"PA","lat":48.8327467496,"lng":2.3550935054,"status":"ok","points":30,"z1":"Salpêtrière","z2":"13ème Ardt"},
