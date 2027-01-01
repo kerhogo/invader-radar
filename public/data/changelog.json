@@ -1,5 +1,7 @@
 {
 "entries":[
+{"date":"2027-01-01","type":"status_change","id":"PA_256","city":"PA","zone":"Chaillot","from":"destroyed","to":"ok"},
+{"date":"2027-01-01","type":"status_change","id":"VRN_03","city":"VRN","from":"ok","to":"damaged"},
 {"date":"2026-12-30","type":"status_change","id":"PA_1049","city":"PA","zone":"Sainte-Avoie","from":"ok","to":"destroyed"},
 {"date":"2026-12-30","type":"status_change","id":"PA_1350","city":"PA","zone":"Notre-Dame-des-Champs","from":"ok","to":"hidden"},
 {"date":"2026-12-29","type":"status_change","id":"PA_592","city":"PA","zone":"Odéon","from":"ok","to":"hidden"},
@@ -374,8 +376,6 @@
 {"date":"2026-08-07","type":"status_change","id":"LSN_08","city":"LSN","from":"ok","to":"damaged"},
 {"date":"2026-08-06","type":"status_change","id":"BGK_11","city":"BGK","zone":"แขวงสีลม","from":"ok","to":"wrecked"},
 {"date":"2026-08-06","type":"status_change","id":"BGK_26","city":"BGK","zone":"แขวงสีลม","from":"ok","to":"destroyed"},
-{"date":"2026-08-06","type":"status_change","id":"GNV_23","city":"GNV","zone":"Grottes et Saint-Gervais","from":"ok","to":"damaged"},
-{"date":"2026-08-06","type":"status_change","id":"LDN_91","city":"LDN","zone":"City of Westminster","from":"ok","to":"destroyed"},
 {"date":"2026-07-26","type":"spotter_news","text":"Dégradation de PA_299. Destruction de ROM_06"},
 {"date":"2026-07-23","type":"spotter_news","text":"Destruction de LJU_19"},
 {"date":"2026-07-22","type":"spotter_news","text":"Destruction de PA_497"},
